@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MEDNOVA | Zamonaviy klinika</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#">✚ MED<span>NOVA</span></a>
+  <button id="menuBtn">☰</button>
+  <nav id="nav">
+    <a href="#about">Klinika</a>
+    <a href="#services">Xizmatlar</a>
+    <a href="#doctors">Shifokorlar</a>
+    <a href="#gallery">Galereya</a>
+    <a href="#contacts">Aloqa</a>
+  </nav>
+  <div class="tools">
+    <select id="language">
+      <option value="uz">UZ</option>
+      <option value="ru">RU</option>
+      <option value="en">EN</option>
+    </select>
+    <button id="theme">☾</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content">
+    <span>MEDNOVA MEDICAL CENTER</span>
+    <h1>Sog‘lig‘ingiz —<br><i>bizning ustuvorligimiz</i></h1>
+    <p>Zamonaviy tibbiyot, malakali shifokorlar va professional xizmat.</p>
+    <a href="#appointment" class="btn">Qabulga yozilish →</a>
+  </div>
+</section>
+
+<section class="info">
+  <div><h3>◷ Ish vaqti</h3><b>05:00 – 00:00</b><p id="status">Holat tekshirilmoqda</p></div>
+  <div><h3>☎ Telefon</h3><b>+998 00 000 00 01</b><p>Asosiy qabulxona</p></div>
+  <div><h3>✚ Tez yordam</h3><b>103</b><p>Shoshilinch yordam</p></div>
+</section>
+
+<section id="about" class="section">
+  <h2>Klinikamiz haqida</h2>
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=1200&q=85" alt="Klinika binosi">
+    <div>
+      <h3>Zamonaviy tibbiyot markazi</h3>
+      <p>Biz bemorlarga sifatli tibbiy xizmat, zamonaviy diagnostika va individual yondashuvni taklif qilamiz.</p>
+      <p>Bizning maqsadimiz — sog‘lom va baxtli hayotga yordam berish.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section light">
+  <h2>Bizning xizmatlar</h2>
+  <div id="servicesGrid" class="services"></div>
+</section>
+
+<section id="doctors" class="section">
+  <h2>Bizning shifokorlar</h2>
+  <p class="subtitle">Mutaxassislarimiz bilan tanishing</p>
+  <div id="doctorsGrid" class="doctors"></div>
+  <p class="note">Shifokorlar haqidagi ma’lumotlar hozircha namuna. Haqiqiy klinika ma’lumotlari bilan almashtiring.</p>
+</section>
+
+<section class="section dark-section">
+  <h2>Klinikamizdagi qulayliklar</h2>
+  <div class="amenities">
+    <div><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&q=80"><h3>Qabulxona</h3></div>
+    <div><img src="https://images.unsplash.com/photo-1632833239869-a37e3a5806d2?auto=format&fit=crop&w=700&q=80"><h3>Koridor</h3></div>
+    <div><img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=80"><h3>Yotoq xonasi</h3></div>
+    <div><img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=700&q=80"><h3>Ko‘rik xonasi</h3></div>
+  </div>
+</section>
+
+<section id="gallery" class="section light">
+  <h2>Klinika fotogalereyasi</h2>
+  <div class="filters" id="filters">
+    <button data-filter="all" class="active">Barchasi</button>
+    <button data-filter="building">Bino</button>
+    <button data-filter="interior">Ichki makon</button>
+    <button data-filter="rooms">Palatalar</button>
+    <button data-filter="medical">Tibbiyot</button>
+    <button data-filter="ambulance">Tez yordam</button>
+  </div>
+  <div id="galleryGrid" class="gallery"></div>
+  <p class="note">50 ta rasmli galereya. Rasmlar namunaviy va haqiqiy klinika rasmlari bilan almashtirilishi mumkin.</p>
+</section>
+
+<section class="section ambulance">
+  <img src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=1200&q=85" alt="Tez yordam avtomobili">
+  <div>
+    <h2>Tez yordam xizmati</h2>
+    <p>Shoshilinch holatlarda tegishli tez tibbiy yordam xizmatiga murojaat qiling.</p>
+    <a href="tel:103" class="btn emergency">103 ga qo‘ng‘iroq qilish</a>
+  </div>
+</section>
+
+<section id="appointment" class="section appointment">
+  <h2>Qabulga yozilish</h2>
+  <form id="booking">
+    <input name="name" placeholder="Ism va familiya" required>
+    <input name="phone" placeholder="Telefon raqam" required>
+    <select name="department" required>
+      <option value="">Mutaxassislikni tanlang</option>
+      <option>Kardiolog</option>
+      <option>Nevrolog</option>
+      <option>Pediatr</option>
+      <option>Ginekolog</option>
+      <option>Stomatolog</option>
+      <option>Jarroh</option>
+      <option>UZI</option>
+    </select>
+    <input type="date" name="date" required>
+    <textarea name="message" placeholder="Qo‘shimcha izoh"></textarea>
+    <button class="btn">So‘rov yuborish →</button>
+    <p id="result"></p>
+  </form>
+</section>
+
+<section id="contacts" class="section light">
+  <h2>Biz bilan bog‘laning</h2>
+  <div class="phones">
+    <a href="tel:+998000000001">☎ +998 91 000 00 01</a>
+    <a href="tel:+998000000002">☎ +998 92 000 00 02</a>
+    <a href="tel:+998000000003">☎ +998 93 000 00 03</a>
+    <a href="tel:+998000000004">☎ +998 94 000 00 04</a>
+    <a href="tel:+998000000005">☎ +998 95 000 00 05</a>
+    <a href="tel:+998000000006">☎ +998 96 000 00 06</a>
+  </div>
+  <div class="map">
+    <h3>📍 Klinika joylashuvi</h3>
+    <p>Haqiqiy manzil kiritilgach xarita shu joyga sozlanadi.</p>
+    <a href="https://www.google.com/maps" target="_blank">Google Maps'ni ochish →</a>
+  </div>
+  <p class="hours">Ish vaqti: har kuni 05:00 – 00:00</p>
+</section>
+
+<footer>
+  <h2>✚ MEDNOVA</h2>
+  <p>Sog‘lig‘ingiz — bizning ustuvorligimiz.</p>
+  <p>© <span id="year"></span> MedNova Medical Center</p>
+</footer>
+
+<div id="lightbox" class="lightbox">
+  <button id="closeLightbox">×</button>
+  <img id="lightboxImg" alt="">
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
